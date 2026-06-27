@@ -1,0 +1,6 @@
+{
+  "name": "PEP Grade 3 English Matching Game",
+  "description": "一个色彩鲜艳、操作直观的三年级英语单词卡通连线小游戏，基于PEP小学英语三年级下册课本开发，包含1-6单元词汇与趣味音效。",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
